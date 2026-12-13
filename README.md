@@ -20,7 +20,6 @@ It provides information about my introduction, educational background, hobbies, 
 ```text
 assignment1/
 ├── profile.html
-├── README.md
 └── image/
     └── profile.jpg
 ```
